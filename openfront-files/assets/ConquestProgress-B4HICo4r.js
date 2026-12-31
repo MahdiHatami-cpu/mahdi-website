@@ -1,0 +1,1 @@
+var e={Easy:2,Medium:8,Hard:20,Impossible:40,Nightmare:60},t={nation:2,tribe:1,player:10};function n(n){return e[n.difficulty]*t[n.target]}function r(e){let t=Math.max(0,Math.floor(Number.isFinite(e)?e:0)),n=Math.floor((Math.sqrt(1+t/12.5)+1)/2),r=50*n*(n-1),i=100*n;return{level:n,current:t-r,next:i,plutonium:(n-1)*5}}export{r as n,n as t};
